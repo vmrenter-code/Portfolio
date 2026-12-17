@@ -3,6 +3,7 @@ import fluentHands from '../assets/fluentHands.png';
 import uniHousing from '../assets/uniHousing.png';
 import owlet from '../assets/owlet.png';
 import HackCoast from '../assets/HackCoast.png'
+import Restopia from '../assets/Restopia.png';
 
 
 const Projects = () =>  {
@@ -49,6 +50,14 @@ const Projects = () =>  {
             desc: 'Track workouts and nutrition ',
             tech: ['React Native', 'Firebase']
             
+        },
+        {
+            id: 6,
+            image: Restopia,
+            title: 'Restopia',
+            desc: 'An iOS-style sleep tracking app that helps people see how their sleep affects how alert they feel. Users can start a bedtime timer or log last night in a pre-filled sheet, rate sleepiness during the day with one tap on a 7-point scale, and review everything in a day-by-day history with weekly insights. Every action can be undone, and all data is saved on the device.',
+            tech: ['Ionic', 'Angular', 'TypeScript', 'Capacitor'],
+            link: 'https://github.com/vmrenter-code/a4-sleeptracker'
         },
 
 
